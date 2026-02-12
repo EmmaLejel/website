@@ -1,0 +1,190 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@font-face {
+  font-family: "great_vibesregular";
+  src:
+    url("greatvibes-regular-webfont.woff2") format("woff2"),
+    url("greatvibes-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/************** fonts *************/
+
+h3 {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 2.2;
+}
+
+h2 {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 2rem;
+}
+
+h1 {
+  font-family: "great_vibesregular", serif;
+  text-shadow: 4px 10px 13px pink;
+  font-size: 5rem;
+}
+p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1rem;
+  max-width: 65ch;
+}
+
+dl {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1rem;
+}
+
+/************** farver, padding og margin *************/
+
+.footer {
+  margin: 2rem 1rem;
+  border: 2px solid brown;
+  margin-top: 2rem;
+}
+.header {
+  background-color: rgb(156, 189, 217);
+  padding: 10px 20px 5px 15px;
+  box-shadow: 3px 5px 5px rgba(0, 0, 0, 0.301);
+}
+
+img {
+  padding-left: 20px;
+  width: 500;
+}
+
+h3 {
+  margin-block: 2rem 1rem;
+  padding-left: 20px;
+  color: brown;
+}
+
+h2 {
+  color: brown;
+  padding-left: 20px;
+  margin-block: 2rem 1rem;
+}
+
+h1 {
+  text-wrap: balance;
+  color: brown;
+  padding-left: 10px;
+  margin-block: 1rem 1rem;
+}
+
+p {
+  margin-block: 1rem 1rem;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  color: palevioletred;
+}
+dl {
+  margin-block: 1rem 3rem;
+  padding-left: 20px;
+  color: lightpink;
+  background-color: palevioletred;
+  margin: 1rem 1rem;
+  padding: 10px;
+}
+dt {
+  color: brown;
+}
+
+.body {
+  background-color: aliceblue;
+}
+
+.linktilforside {
+  background-color: palevioletred;
+  color: rgb(251, 201, 208);
+  margin: 1rem 1rem;
+  padding: 10px;
+}
+/****************** billeder **************/
+img {
+  border: 8px solid brown;
+  margin-top: 2rem;
+  padding: 10px;
+}
+/*************** format ***************/
+main {
+  max-width: 1200 px;
+  padding: 1.5rem;
+  margin: auto;
+}
+/*************** menu ***************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  background-color: brown;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 30px;
+  margin-left: 30px;
+  padding: 1px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: brown;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: rgb(231, 134, 147);
+}
+
+@media (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
